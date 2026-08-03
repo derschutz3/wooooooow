@@ -1,0 +1,412 @@
+{
+  "alerts": [
+    {
+      "id": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "originCode": "GRU",
+      "destinationCode": "LIS",
+      "originLabel": "GRU · Sao Paulo, Brasil",
+      "destinationLabel": "LIS · Lisboa, Portugal",
+      "maxTargetPrice": 1900,
+      "scope": "international",
+      "frequencyHours": 6,
+      "isActive": true,
+      "createdAt": "2026-07-31T05:45:58.056Z",
+      "updatedAt": "2026-07-31T19:00:00.006Z",
+      "lastLowestPrice": 2880,
+      "lastCheckedAt": "2026-07-31T19:00:00.006Z"
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "d8e17107-d603-4db2-be0a-2ce039044ca6",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T19:00:00.006Z"
+    },
+    {
+      "id": "b36d6aea-fa75-45e9-afec-cb549b37f18f",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T18:00:00.006Z"
+    },
+    {
+      "id": "21ba7032-7b7e-40e1-8c41-3f46718e2ff1",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T17:00:00.005Z"
+    },
+    {
+      "id": "40217751-2e8b-4543-bb79-c2b6c62b050e",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T16:00:00.009Z"
+    },
+    {
+      "id": "9d01a83d-e566-4e22-9857-6bda89d8472e",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T15:00:00.004Z"
+    },
+    {
+      "id": "46503d04-1f9c-468f-a637-9f1684a459a4",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T14:00:00.006Z"
+    },
+    {
+      "id": "94b0e986-ff2e-423d-9447-b231c391bc37",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T13:00:00.007Z"
+    },
+    {
+      "id": "b5a2dc6d-5cce-4a94-ab11-6b0ae379d16f",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T12:00:00.006Z"
+    },
+    {
+      "id": "b8ef59d8-79c1-4f8a-9397-6955d90fa49b",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T11:00:00.008Z"
+    },
+    {
+      "id": "2f78b251-33e6-4dc2-8f33-6fbc605d3c61",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T10:00:00.007Z"
+    },
+    {
+      "id": "e687a117-fcb4-42c0-bde7-9d4e775e3004",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T09:00:00.007Z"
+    },
+    {
+      "id": "dc22b59b-481d-431e-b18e-48417b7ab62c",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T08:00:00.006Z"
+    },
+    {
+      "id": "d37967be-8464-4933-91d2-26a3a5d24212",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T07:00:00.006Z"
+    },
+    {
+      "id": "415158e7-5931-4dbb-be82-cffed8c59366",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T06:00:00.006Z"
+    },
+    {
+      "id": "f7d1a25b-510e-4640-8bed-ee9f9b4f2b41",
+      "alertId": "86e943ec-7f0e-40bd-9eaa-b9c32e36fcff",
+      "lowestPrice": 2880,
+      "averagePrice": 3892,
+      "currency": "BRL",
+      "checkedAt": "2026-07-31T05:45:58.057Z"
+    }
+  ],
+  "routeCache": [
+    {
+      "id": "ba77c303-d5db-4b38-9b9f-d2b408d56c81",
+      "originCode": "GRU",
+      "destinationCode": "LIS",
+      "scope": "international",
+      "payload": {
+        "offers": [
+          {
+            "id": "deal-gru-lis-0",
+            "scope": "international",
+            "originCode": "GRU",
+            "destinationCode": "LIS",
+            "originCity": "Sao Paulo",
+            "destinationCity": "Lisboa",
+            "destinationCountry": "Portugal",
+            "departureDate": "2026-08-30",
+            "returnDate": "2026-10-18",
+            "airlineCodes": [
+              "TP"
+            ],
+            "primaryAirlineName": "TAP Air Portugal",
+            "bookingUrl": "https://www.flytap.com/pt-br/reservar-voos?origin=GRU&destination=LIS&departure=2026-10-05&return=2026-10-18&adults=1",
+            "durationMinutes": 590,
+            "hasStopovers": false,
+            "priceTotal": 2880,
+            "currency": "BRL",
+            "savingsPercent": 26,
+            "lastUpdatedAt": "2026-07-31T18:44:57.245Z",
+            "source": "fallback"
+          }
+        ],
+        "comparedAveragePrice": 3892,
+        "source": "fallback"
+      },
+      "cachedAt": "2026-07-31T19:00:00.005Z",
+      "expiresAt": "2026-07-31T19:15:00.005Z"
+    },
+    {
+      "id": "c2699a4b-3216-4443-a25b-ecf7cbf27471",
+      "originCode": "GRU",
+      "destinationCode": "SCL",
+      "scope": "international",
+      "payload": {
+        "offers": [
+          {
+            "id": "fallback-GRU-SCL-0",
+            "scope": "international",
+            "originCode": "GRU",
+            "destinationCode": "SCL",
+            "originCity": "Sao Paulo",
+            "destinationCity": "Santiago",
+            "destinationCountry": "Chile",
+            "departureDate": "2026-09-15",
+            "returnDate": "2026-09-22",
+            "airlineCodes": [
+              "TP"
+            ],
+            "primaryAirlineName": "TAP Air Portugal",
+            "bookingUrl": "https://www.flytap.com/pt-br/reservar-voos?origin=GRU&destination=SCL&departure=2026-09-15&return=2026-09-22&adults=1",
+            "durationMinutes": 590,
+            "hasStopovers": false,
+            "priceTotal": 2990,
+            "currency": "BRL",
+            "savingsPercent": 26,
+            "lastUpdatedAt": "2026-07-31T17:01:06.354Z",
+            "source": "fallback"
+          }
+        ],
+        "comparedAveragePrice": 4041,
+        "source": "fallback"
+      },
+      "cachedAt": "2026-07-31T17:01:06.355Z",
+      "expiresAt": "2026-07-31T17:16:06.355Z"
+    },
+    {
+      "id": "e192fb44-5d03-4a01-b461-1364bded1677",
+      "originCode": "GRU",
+      "destinationCode": "MIA",
+      "scope": "international",
+      "payload": {
+        "offers": [
+          {
+            "id": "deal-gig-eze-0",
+            "scope": "international",
+            "originCode": "GIG",
+            "destinationCode": "EZE",
+            "originCity": "Rio de Janeiro",
+            "destinationCity": "Buenos Aires",
+            "destinationCountry": "Argentina",
+            "departureDate": "2026-08-21",
+            "returnDate": "2026-08-30",
+            "airlineCodes": [
+              "AR"
+            ],
+            "durationMinutes": 195,
+            "hasStopovers": false,
+            "priceTotal": 1189,
+            "currency": "BRL",
+            "savingsPercent": 31,
+            "lastUpdatedAt": "2026-07-31T05:45:59.450Z",
+            "source": "fallback"
+          },
+          {
+            "id": "deal-gru-lis-1",
+            "scope": "international",
+            "originCode": "GRU",
+            "destinationCode": "LIS",
+            "originCity": "Sao Paulo",
+            "destinationCity": "Lisboa",
+            "destinationCountry": "Portugal",
+            "departureDate": "2026-08-21",
+            "returnDate": "2026-08-30",
+            "airlineCodes": [
+              "TP"
+            ],
+            "durationMinutes": 590,
+            "hasStopovers": false,
+            "priceTotal": 2880,
+            "currency": "BRL",
+            "savingsPercent": 26,
+            "lastUpdatedAt": "2026-07-31T05:45:59.450Z",
+            "source": "fallback"
+          },
+          {
+            "id": "deal-cnf-mia-2",
+            "scope": "international",
+            "originCode": "CNF",
+            "destinationCode": "MIA",
+            "originCity": "Belo Horizonte",
+            "destinationCity": "Miami",
+            "destinationCountry": "Estados Unidos",
+            "departureDate": "2026-08-21",
+            "returnDate": "2026-08-30",
+            "airlineCodes": [
+              "AA",
+              "G3"
+            ],
+            "durationMinutes": 630,
+            "hasStopovers": true,
+            "priceTotal": 3249,
+            "currency": "BRL",
+            "savingsPercent": 18,
+            "lastUpdatedAt": "2026-07-31T05:45:59.450Z",
+            "source": "fallback"
+          }
+        ],
+        "comparedAveragePrice": 3192,
+        "source": "fallback"
+      },
+      "cachedAt": "2026-07-31T05:47:59.507Z",
+      "expiresAt": "2026-07-31T06:02:59.507Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "8f4c7da6-8123-4dd4-938f-b1ff59fb570a",
+      "email": "teste.1785517376059@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "f745145a39d59190beb42e393ae8e78b648dc8382683525a1c763ab5ee82331d86ae6c14ad2642e55215a0ac42bd95eae1d6151d715911cfbbaaa2a3dd57cd5b",
+      "passwordSalt": "a87dcfe02a7daaaddd58ac26d34e001e",
+      "createdAt": "2026-07-31T17:02:56.115Z"
+    },
+    {
+      "id": "4c7c65f3-b3dd-4fe0-9f73-dba15aa47286",
+      "email": "teste.1785517266359@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "9a24601946a0c08885da55abb50d46cd953ab57e8b52738572130bf43628463a3a967438f6b79726d6c918a8fb9825fdefd4446d5b92f80cce1accf836954d76",
+      "passwordSalt": "4a2be92bcaa749207e35052ac0ffb0ff",
+      "createdAt": "2026-07-31T17:01:06.413Z"
+    },
+    {
+      "id": "df65242d-72e5-4397-8bf1-343fa198a17c",
+      "email": "teste.1785516150852@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "3c62dfaab3a623e02f777e5f19843ab432443d5b09da97d519b725dc0e9521937d643e973898d04f8cad1ec2a2b22930e2f2ad454a9f26337d2b369f57f3a247",
+      "passwordSalt": "84841ddc17fd64085fe23a61593316b4",
+      "createdAt": "2026-07-31T16:42:30.916Z"
+    },
+    {
+      "id": "b9416b93-41a0-475d-ad66-205f7d4004c1",
+      "email": "teste.1785516124379@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "8fed8c58a456c7c612384fc5ce1914e0cb70620a601a558e81cc6ee9471a330e7b79424b6a50acd2515d73d354663b88ed4262f57252e9751c75200696cc0100",
+      "passwordSalt": "1934b69529c1b754db6cb68fba8cedd0",
+      "createdAt": "2026-07-31T16:42:04.433Z"
+    },
+    {
+      "id": "f951cb97-a033-46d4-9817-f13713de67fb",
+      "email": "teste.santiago.20260731@example.com",
+      "name": "Teste Santiago",
+      "passwordHash": "8833d5a2910ca3a249f104a684edb75576e21c224b1a7665c15867de471e60b8c21703fc2a9856154a3df70f5010cef1406d1f3441bd24ae5832b1de68be35c3",
+      "passwordSalt": "2ba545a0d945f8427e9977e115a71845",
+      "createdAt": "2026-07-31T16:37:02.319Z"
+    },
+    {
+      "id": "d72d83e3-3fde-4024-a5db-f9a877e541ad",
+      "email": "teste.1785478270311@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "071e1c86add50fd9d12f5048e5160a40711ae70d9d23c2617aad5f35e038e7f80102d3daad84a98c0de099ce3f4cfbc492dba20fbdde9232f019c376b6275355",
+      "passwordSalt": "c6fcac1a7bc38ee0df317b086f5e329e",
+      "createdAt": "2026-07-31T06:11:10.391Z"
+    },
+    {
+      "id": "8a3b71b4-e97b-4dd5-ab6d-247ae2036c3b",
+      "email": "maria.radar.login@teste.dev",
+      "name": "Maria Radar",
+      "passwordHash": "37831652604607e7bc5a97cda8c49aa2833529850b180ccfed5cbe093e5e527ba057f71ceec9ab6b4ddfc20321a6b24ae7388056511b0a3be54fd99fc4d8be99",
+      "passwordSalt": "7abb14e5da0ff069e22a1bf2b200fd7c",
+      "createdAt": "2026-07-31T06:06:03.648Z"
+    },
+    {
+      "id": "44b3279a-de1a-4101-b5f8-b21cec7b81f6",
+      "email": "teste.1785477888363@aeroradar.dev",
+      "name": "Usuario Teste",
+      "passwordHash": "7401132edd21d03e46ab4ff8bc47d016a31df3ab5b884f7923117baf4d4a0f215ab37607cb0757b9518813917208a2f162a41feb66b22cfb7e9c10bb8dc7f48e",
+      "passwordSalt": "bdcee893aace99eddb7be3b04779cb5e",
+      "createdAt": "2026-07-31T06:04:48.437Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "54ac1252-a8a6-49bd-90da-04c7b8a759a7",
+      "userId": "8f4c7da6-8123-4dd4-938f-b1ff59fb570a",
+      "tokenHash": "401c75819835229ee081f08febdd97653936394ad6102b3718a41654981958db",
+      "createdAt": "2026-07-31T17:02:56.194Z",
+      "expiresAt": "2026-08-30T17:02:56.194Z"
+    },
+    {
+      "id": "516c05b5-9046-41f0-af90-5bfafd2bbb8f",
+      "userId": "4c7c65f3-b3dd-4fe0-9f73-dba15aa47286",
+      "tokenHash": "1b44009b08d9d30b192e10a8cab2e57914c0e6cff839084b46825fbed98608fd",
+      "createdAt": "2026-07-31T17:01:06.480Z",
+      "expiresAt": "2026-08-30T17:01:06.480Z"
+    },
+    {
+      "id": "d731865a-4043-41e3-a8fc-62a4d44bafec",
+      "userId": "df65242d-72e5-4397-8bf1-343fa198a17c",
+      "tokenHash": "958cc24031f331730f115deae1c46529a54fb8886d8d9625274b01b56d7226c5",
+      "createdAt": "2026-07-31T16:42:31.000Z",
+      "expiresAt": "2026-08-30T16:42:31.000Z"
+    },
+    {
+      "id": "93b23c62-8ca7-4c17-9c45-4933cd70cc82",
+      "userId": "b9416b93-41a0-475d-ad66-205f7d4004c1",
+      "tokenHash": "37b1db2b155a1154cb2e8f02c4d6f23bf2d88930ed55b55fdcf5939202ec481d",
+      "createdAt": "2026-07-31T16:42:04.507Z",
+      "expiresAt": "2026-08-30T16:42:04.507Z"
+    },
+    {
+      "id": "7c249cb2-b72c-43e9-ad7b-421a42fd3fdc",
+      "userId": "f951cb97-a033-46d4-9817-f13713de67fb",
+      "tokenHash": "d564434555c9e2366b0480f13b2a54306afc942d841e9a8a96a0f57cddd55fa9",
+      "createdAt": "2026-07-31T16:37:02.321Z",
+      "expiresAt": "2026-08-30T16:37:02.321Z"
+    },
+    {
+      "id": "7432cab4-5c46-4b2d-9be2-e8505522ac16",
+      "userId": "d72d83e3-3fde-4024-a5db-f9a877e541ad",
+      "tokenHash": "101d5ac7c8480a0bdab4da21f25be3899cdecb25fd46eaa18ece7b9e4d19594d",
+      "createdAt": "2026-07-31T06:11:10.478Z",
+      "expiresAt": "2026-08-30T06:11:10.478Z"
+    },
+    {
+      "id": "022fb0d8-716d-49b1-831c-5ea5e5a7b024",
+      "userId": "44b3279a-de1a-4101-b5f8-b21cec7b81f6",
+      "tokenHash": "787b57660f6bea5313b0d36564aa62d8491c9df9f9f9ed02d4bc5651e7b754f7",
+      "createdAt": "2026-07-31T06:04:48.521Z",
+      "expiresAt": "2026-08-30T06:04:48.521Z"
+    }
+  ]
+}

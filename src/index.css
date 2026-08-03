@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sand: #eef3f8;
+  --paper: #ffffff;
+  --panel: #f6f9fc;
+  --ink: #0f2740;
+  --muted: #607388;
+  --line: #d8e2ec;
+  --line-strong: #bfcedd;
+  --lime: #d9ecff;
+  --sky: #d9ebfb;
+  --peach: #e9f1f8;
+  --shadow-soft: rgba(15, 39, 64, 0.08);
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  background: var(--sand);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72), transparent 20%),
+    linear-gradient(to right, rgba(15, 39, 64, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 39, 64, 0.025) 1px, transparent 1px),
+    var(--sand);
+  background-size: 28px 28px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: 'Instrument Serif', 'Times New Roman', serif;
+  text-wrap: balance;
+}
